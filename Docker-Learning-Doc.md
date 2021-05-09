@@ -36,4 +36,13 @@ It will show all the running container.
 It will show all created container as well.
 
 
+`docker container create hello-world`
+
+create it will create runnable container from mentioned image 
+
+`docker container start <container id>`
+
+it will start the container 
+
+
 
