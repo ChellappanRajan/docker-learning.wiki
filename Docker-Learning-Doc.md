@@ -49,4 +49,8 @@ To print and see the changes on the terminal we need to add -a flag (attach)
 `docker container start -a <container-id>`
 
 
+To clean up all the container
+
+`docker system prune --all`
+  --all all unused dangling image
 
