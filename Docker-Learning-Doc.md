@@ -25,3 +25,15 @@ container- docker context
 busybox image is kind of unix server to download
 
 `docker container run busybox`
+
+
+`docker container ls`
+
+It will show all the running container.
+
+`docker container ls -a`
+
+It will show all created container as well.
+
+
+
