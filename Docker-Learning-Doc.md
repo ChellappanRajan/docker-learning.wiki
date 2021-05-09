@@ -42,7 +42,11 @@ create it will create runnable container from mentioned image
 
 `docker container start <container id>`
 
-it will start the container 
+it will start the container but will not print anything on screen
+
+To print and see the changes on the terminal we need to add -a flag (attach)
+
+`docker container start -a <container-id>`
 
 
 
