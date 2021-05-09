@@ -18,6 +18,10 @@ When we run docker version on terminal it wil list two things,that is Docker cli
 
 ### Docker Default Comments
 
-docker container run hello-world
+`docker container run hello-world`
 
 container- docker context
+
+busybox image is kind of unix server to download
+
+`docker container run busybox`
