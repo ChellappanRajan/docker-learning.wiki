@@ -3,3 +3,6 @@
 
 ## What is image?
  Image is readonly template full of instruction which is used to create container.
+
+## What is container?
+  Container is runnable instance of an image.Container will run inside our computer, It wil have memory and own networking.It will have resources seperate from operating system.
