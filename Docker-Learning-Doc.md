@@ -10,8 +10,14 @@
 
 When we run docker version on terminal it wil list two things,that is Docker client and Docker server.
 
-Docker Server or Docker Daemon
+### Docker Server or Docker Daemon
  This will create image and running container, it will take care of background processing
 
-Docker CLI
+### Docker CLI
  command line tool we can interact with docker server or daemon
+
+### Docker Default Comments
+
+docker container run hello-world
+
+container- docker context
