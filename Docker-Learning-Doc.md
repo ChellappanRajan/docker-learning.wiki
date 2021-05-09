@@ -6,3 +6,12 @@
 
 ## What is container?
   Container is runnable instance of an image.Container will run inside our computer, It wil have memory and own networking.It will have resources seperate from operating system.
+
+
+When we run docker version on terminal it wil list two things,that is Docker client and Docker server.
+
+Docker Server or Docker Daemon
+ This will create image and running container, it will take care of background processing
+
+Docker CLI
+ command line tool we can interact with docker server or daemon
