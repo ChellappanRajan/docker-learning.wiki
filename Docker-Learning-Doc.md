@@ -78,6 +78,7 @@ To view detailed information about containerr
 `docker container inspect <container id>`
 
 Running command on already running container
+
 `docker container exec -it <container id>`
 
  exec allows us to run command inside alreay running container
