@@ -54,3 +54,6 @@ To clean up all the container
 `docker system prune --all`
   --all all unused dangling image
 
+`docker container logs id`
+it will show errors, logs information
+
