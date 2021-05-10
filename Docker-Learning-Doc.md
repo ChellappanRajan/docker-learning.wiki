@@ -57,3 +57,11 @@ To clean up all the container
 `docker container logs id`
 it will show errors, logs information
 
+`docker container stop container id`
+
+It will stop the running container.It will wait 10ms then only it will run kill command behind the scene
+
+`docker container kill container id`
+
+It will shutdown immediatley without waiting.
+
