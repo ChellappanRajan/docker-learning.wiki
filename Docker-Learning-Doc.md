@@ -65,3 +65,11 @@ It will stop the running container.It will wait some seconds then only it will r
 
 It will shutdown immediatley without waiting.
 
+`docker container rm containerId`
+
+It will remove the container
+
+If we want to force to remove container
+
+`docker container rm -f container id`
+
